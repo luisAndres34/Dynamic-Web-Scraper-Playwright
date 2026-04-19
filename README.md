@@ -19,7 +19,6 @@ Ensure you have Python 3.7+ installed. You will need to install the required Pyt
    ```bash
    pip install playwright pandas openpyxl
    ```
-   *(Note: `openpyxl` is required by Pandas to write to Excel files).*
 3. Install the Playwright Chromium browser:
    ```bash
    playwright install chromium
@@ -30,9 +29,8 @@ Ensure you have Python 3.7+ installed. You will need to install the required Pyt
 Run the script from your terminal:
 
 ```bash
-python scraper.py
+python main.py
 ```
-*(Replace `scraper.py` with the actual name of your Python file).*
 
 ## Output
 The script navigates to the target site, retrieves the dynamically loaded 2015 Oscar nominations data, and generates a file named **`oscars_2015_dynamic.xlsx`** in the same directory.
